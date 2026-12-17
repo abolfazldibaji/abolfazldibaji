@@ -1,177 +1,120 @@
-
 <div align="center">
 
-<img src="assets/black-gold-banner.png" width="100%" alt="Abolfazl Dibaji | Research and Engineering" />
+<img src="assets/golden-header.gif" width="100%" alt="Abolfazl Dibaji — animated black and gold banner"/>
 
 <br/>
 
-# ABOLFAZL DIBAJI
+<a href="https://abolfazldibaji.ir"><img src="https://img.shields.io/badge/WEBSITE-Visit%20Portfolio-D6AD55?style=for-the-badge&labelColor=111111"/></a>
+<a href="https://scholar.google.com/citations?hl=en&user=rkAuHUAAAAAJ"><img src="https://img.shields.io/badge/GOOGLE%20SCHOLAR-Research%20Profile-D6AD55?style=for-the-badge&labelColor=111111"/></a>
+<a href="https://www.researchgate.net/profile/Abolfazl-Dibaji"><img src="https://img.shields.io/badge/RESEARCHGATE-Publications-D6AD55?style=for-the-badge&labelColor=111111"/></a>
 
-### Ph.D. Student in Computer Engineering
-
-**Software Engineering | Amirkabir University of Technology**
-
-Artificial Intelligence · Machine Learning · Network Science · Cloud Computing
-
-<br/>
-
-<a href="https://abolfazldibaji.ir">
-  <img src="https://img.shields.io/badge/PERSONAL_WEBSITE-D6AD55?style=for-the-badge&logo=googlechrome&logoColor=111111" />
-</a>
-<a href="https://scholar.google.com/scholar?q=Abolfazl+Dibaji">
-  <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-D6AD55?style=for-the-badge&logo=googlescholar&logoColor=111111" />
-</a>
-<a href="https://www.researchgate.net/profile/Abolfazl-Dibaji">
-  <img src="https://img.shields.io/badge/RESEARCHGATE-D6AD55?style=for-the-badge&logo=researchgate&logoColor=111111" />
-</a>
-
+<br/><br/><sub>RESEARCH · ENGINEERING · INNOVATION</sub>
 </div>
 
 ---
 
-## ABOUT ME
+## About
 
-Ph.D. student in Computer Engineering (Software Engineering) at **Amirkabir University of Technology (Tehran Polytechnic)**.
+I am a PhD student in **Software Engineering** at **Amirkabir University of Technology (Tehran Polytechnic)**. My research interests include intelligent data analysis, machine learning, graph-based methods, and software systems.
 
-Interested in intelligent computing, data-driven methods, software systems, and computational optimization.
+I enjoy connecting rigorous research with practical engineering — from building data-driven models to studying the behavior and performance of complex software systems.
 
-My academic and professional activities combine research, software development, and university teaching.
+<img src="assets/gold-divider.svg" width="100%" alt=""/>
 
-## RESEARCH INTERESTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**ARTIFICIAL INTELLIGENCE**
-
-- Machine Learning
-- Deep Learning
-- Explainable AI
-- Data Mining
-- Predictive Modeling
-
-</td>
-<td width="50%" valign="top">
-
-**NETWORK SCIENCE & DATA**
-
-- Network Science
-- Graph-based Analysis
-- Feature Selection
-- Feature Engineering
-- Statistical Learning
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**SOFTWARE ENGINEERING**
-
-- Software Analytics
-- Software Quality
-- Software Defect Prediction
-- Intelligent Software Systems
-
-</td>
-<td width="50%" valign="top">
-
-**CLOUD COMPUTING**
-
-- Cloud Performance Modeling
-- Workload Characterization
-- Arrival-Rate Burstiness
-- Service-Demand Burstiness
-- Multi-objective Optimization
-
-</td>
-</tr>
-</table>
-
-## TECHNICAL SKILLS
+## Research Interests
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,java,c,matlab&theme=dark" />
-
-<br/><br/>
-
-**MACHINE LEARNING & DATA SCIENCE**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-
-<br/><br/>
-
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode&theme=dark" />
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Explainable AI`  
+`Data Mining` · `Feature Selection` · `Graph Mining` · `Network Science`  
+`Software Analytics` · `Software Defect Prediction` · `Cloud Computing`  
+`Performance Modeling` · `Workload Characterization` · `Multi-objective Optimization`
 
 </div>
 
-## SELECTED PUBLICATIONS
+## Technical Skills
 
-**2024 · Engineering Research Express**
+**Programming & Data**
+<br/>
+<img src="https://img.shields.io/badge/Python-1B1B1B?style=flat-square&logo=python&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Java-1B1B1B?style=flat-square&logo=openjdk&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/C-1B1B1B?style=flat-square&logo=c&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/C%2B%2B-1B1B1B?style=flat-square&logo=cplusplus&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/C%23-1B1B1B?style=flat-square&logo=csharp&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/JavaScript-1B1B1B?style=flat-square&logo=javascript&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Erlang-1B1B1B?style=flat-square&logo=erlang&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/SQL-1B1B1B?style=flat-square&logo=postgresql&logoColor=D6AD55"/>
 
-Graph-based feature engineering for enhanced machine learning in rolling element bearing fault diagnosis.
+**Web & Application Development**
+<br/>
+<img src="https://img.shields.io/badge/HTML5-1B1B1B?style=flat-square&logo=html5&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/CSS3-1B1B1B?style=flat-square&logo=css3&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/ASP.NET-1B1B1B?style=flat-square&logo=dotnet&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/WordPress-1B1B1B?style=flat-square&logo=wordpress&logoColor=D6AD55"/>
 
-[DOI: 10.1088/2631-8695/ad8ff0](https://doi.org/10.1088/2631-8695/ad8ff0)
+**AI, Machine Learning & Data Tools**
+<br/>
+<img src="https://img.shields.io/badge/Scikit--learn-1B1B1B?style=flat-square&logo=scikitlearn&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/PyTorch-1B1B1B?style=flat-square&logo=pytorch&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/TensorFlow-1B1B1B?style=flat-square&logo=tensorflow&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Orange-1B1B1B?style=flat-square&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/MATLAB-1B1B1B?style=flat-square&logo=mathworks&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Pandas-1B1B1B?style=flat-square&logo=pandas&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/NumPy-1B1B1B?style=flat-square&logo=numpy&logoColor=D6AD55"/>
 
-**2024 · Kardan Journal of Engineering and Technology**
+**Development, Productivity & Creative Tools**
+<br/>
+<img src="https://img.shields.io/badge/Git-1B1B1B?style=flat-square&logo=git&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/GitHub-1B1B1B?style=flat-square&logo=github&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Linux-1B1B1B?style=flat-square&logo=linux&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Docker-1B1B1B?style=flat-square&logo=docker&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Microsoft%20Office-1B1B1B?style=flat-square&logo=microsoftoffice&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Photoshop-1B1B1B?style=flat-square&logo=adobephotoshop&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/Canva-1B1B1B?style=flat-square&logo=canva&logoColor=D6AD55"/>
+<img src="https://img.shields.io/badge/AI%20Tools-1B1B1B?style=flat-square&logo=openai&logoColor=D6AD55"/>
 
-Advancing Cardiovascular Disease Network Analysis: A Comparative Study of Correlation-Based Graph Construction and Link Prediction.
+<img src="assets/gold-divider.svg" width="100%" alt=""/>
 
-[DOI: 10.31841/KJET.2024.38](https://doi.org/10.31841/KJET.2024.38)
-
-**2024 · IEEE AISP**
-
-Community Detection to Improve Machine Learning Based Heart Disease Prediction.
-
-[DOI: 10.1109/AISP61396.2024.10475216](https://doi.org/10.1109/AISP61396.2024.10475216)
-
-**2023 · IEEE ICCKE**
-
-Improving Machine Learning Classification of Heart Disease Using the Graph-Based Techniques.
-
-[DOI: 10.1109/ICCKE58845.2023.10326444](https://doi.org/10.1109/ICCKE58845.2023.10326444)
-
-[View All Publications on Google Scholar](https://scholar.google.com/scholar?q=Abolfazl+Dibaji)
-
-## HONORS & RECOGNITION
-
-- **ISAMA Award** — Award Recipient.
-- **Rahisho Competition** — First Place, Team Pars One.
-- **Team Leadership** — Team Leader of Pars One.
-- **Shahid Sajjad Zobajardi Special Award** — Artificial Intelligence Category.
-
-## TEACHING & ACADEMIC ACTIVITIES
-
-- Head Teaching Assistant — Applied Machine Learning.
-- Teaching Assistant & Workshop Coordinator — Advanced Programming.
-- Computer Fundamentals and Programming Workshops.
-
-## CONTRIBUTION ACTIVITY
+## Selected Publications
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/abolfazldibaji/abolfazldibaji/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Activity" />
-
+<a href="https://doi.org/10.1088/2631-8695/ad8ff0"><img src="assets/publication-01.svg" width="100%" alt="2024 Graph-based feature engineering — Engineering Research Express"/></a>
+<a href="https://doi.org/10.31841/KJET.2024.38"><img src="assets/publication-02.svg" width="100%" alt="2024 Cardiovascular Disease Network Analysis — Kardan Journal"/></a>
+<a href="https://doi.org/10.1109/AISP61396.2024.10475216"><img src="assets/publication-03.svg" width="100%" alt="2024 Community Detection — IEEE AISP"/></a>
+<a href="https://doi.org/10.1109/ICCKE58845.2023.10326444"><img src="assets/publication-04.svg" width="100%" alt="2023 Graph-Based Heart Disease Classification — IEEE ICCKE"/></a>
 </div>
 
----
+<div align="center">
+<a href="https://scholar.google.com/citations?hl=en&user=rkAuHUAAAAAJ"><img src="https://img.shields.io/badge/Explore%20all%20publications-Google%20Scholar-D6AD55?style=for-the-badge&labelColor=111111"/></a>
+</div>
+
+## Honors & Recognition
+
+- **ISAMA Award** — Award recipient.
+- **First Place — Rahisho Competition**, with **Team Pars One**; served as team leader.
+- **Shahid Sajjad Zobajardi Special Award** — Artificial Intelligence category.
+
+## Academic & Teaching Activities
+
+- **Head Teaching Assistant — Applied Machine Learning**
+- **Teaching Assistant & Workshop Coordinator — Advanced Programming**
+- **Teaching Assistant — Computer Fundamentals and Programming Workshops**
+
+<img src="assets/gold-divider.svg" width="100%" alt=""/>
+
+## Contribution Activity
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/abolfazldibaji/abolfazldibaji/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Golden GitHub contribution animation"/>
+<sub>An animated view of my GitHub contribution activity.</sub>
+</div>
 
-<a href="https://abolfazldibaji.ir">
-  <img src="https://img.shields.io/badge/VISIT_MY_WEBSITE-D6AD55?style=for-the-badge&logo=googlechrome&logoColor=111111" />
-</a>
+## Connect
 
-<br/><br/>
-
-<sub>RESEARCH · INNOVATION · ENGINEERING</sub>
-
-<sub>© Abolfazl Dibaji</sub>
-
+<div align="center">
+<a href="https://abolfazldibaji.ir"><img src="https://img.shields.io/badge/Personal%20Website-D6AD55?style=for-the-badge&logo=googlechrome&logoColor=111111&labelColor=111111"/></a>
+<a href="https://scholar.google.com/citations?hl=en&user=rkAuHUAAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-D6AD55?style=for-the-badge&logo=googlescholar&logoColor=111111&labelColor=111111"/></a>
+<a href="https://www.researchgate.net/profile/Abolfazl-Dibaji"><img src="https://img.shields.io/badge/ResearchGate-D6AD55?style=for-the-badge&logo=researchgate&logoColor=111111&labelColor=111111"/></a>
+<a href="https://github.com/abolfazldibaji"><img src="https://img.shields.io/badge/GitHub-D6AD55?style=for-the-badge&logo=github&logoColor=111111&labelColor=111111"/></a>
+<br/><br/><sub>Designed with precision · Built around research and engineering</sub>
 </div>
