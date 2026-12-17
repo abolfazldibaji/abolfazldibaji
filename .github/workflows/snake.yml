@@ -1,30 +1,23 @@
-
-name: Generate Gold Contribution Snake
-
+name: Generate Golden Contribution Snake
 on:
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
-
+    branches: [main]
 permissions:
   contents: write
-
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Generate gold contribution snake
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: abolfazldibaji
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23D6AD55&color_dots=%230D0D0D,%23301F0B,%236C4B1D,%23B8862B,%23E5C47B
-
-      - name: Publish contribution animation
+      - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
