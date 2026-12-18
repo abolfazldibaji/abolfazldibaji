@@ -70,7 +70,7 @@ I am interested in developing reliable, explainable, and data-driven approaches 
 <img src="https://img.shields.io/badge/NumPy-171717?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Pandas-171717?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas"/>
 <img src="https://img.shields.io/badge/MATLAB-171717?style=for-the-badge&logo=mathworks&logoColor=E16737" alt="MATLAB"/>
-<img src="assets/orange-data-mining.svg" height="28" alt="Orange Data Mining icon"/> **Orange Data Mining**
+<img src="assets/orange-data-mining.svg" height="28" alt="Orange Data Mining icon"/>
 </p>
 
 **Development, Productivity & Design**
@@ -83,7 +83,7 @@ I am interested in developing reliable, explainable, and data-driven approaches 
 <img src="https://img.shields.io/badge/Microsoft%20Office-171717?style=for-the-badge&logo=microsoftoffice&logoColor=D83B01" alt="Microsoft Office"/>
 <img src="https://img.shields.io/badge/Photoshop-171717?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop"/>
 <img src="https://img.shields.io/badge/Canva-171717?style=for-the-badge&logo=canva&logoColor=00C4CC" alt="Canva"/>
-<img src="assets/ai-tools.svg" height="28" alt="AI tools icon"/> **AI-assisted tools**
+<img src="assets/ai-tools.svg" height="28" alt="AI tools icon"/>
 </p>
 
 <p align="center"><img src="assets/gold-divider.svg" width="100%" alt=""/></p>
